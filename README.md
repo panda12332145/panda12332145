@@ -56,6 +56,7 @@ Como estudante de cibersegurança, iniciei meu percurso no mundo da programaçã
 | Certification / Course | Status | Progress |
 |---|---|---|
 | 🎓 Análise e Desenvolvimento de Sistemas (Estácio) | 📖 Studying | ![](https://geps.dev/progress/20) |
+| 🎓 Harvard CS50 – Computer Science | 📖 Studying | ![](https://geps.dev/progress/30) |
 | 🌐 Cisco CCNA (200-301) | 📖 Studying | ![](https://geps.dev/progress/35) |
 | 🛡️ CompTIA Security+ (SY0-701) | 📋 Planned | ![](https://geps.dev/progress/5) |
 | 🔴 eJPT (eLearnSecurity) | 🎯 Next | ![](https://geps.dev/progress/0) |
