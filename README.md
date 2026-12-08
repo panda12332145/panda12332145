@@ -387,7 +387,7 @@ Como estudante de cibersegurança, iniciei meu percurso no mundo da programaçã
 
 <div align="center">
 
-<a href="https://tryhackme.com/p/athosfrog">
+<a href="https://tryhackme.com/p/X86BinaryGhost">
   <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/>
 </a>
 
