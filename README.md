@@ -332,6 +332,11 @@ Como estudante de cibersegurança, iniciei meu percurso no mundo da programaçã
   <img src="https://github-profile-trophy.vercel.app/?username=panda12332145&theme=dracula&row=2&no-bg=true&column=3&margin-w=15&margin-h=15" />
 </p>
 
+
+<p align="center">
+  SVG ANIMADO />
+</p>
+
 | ![panda12332145 Stats Profile](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=panda12332145&theme=dark) | ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=panda12332145&theme=dark) |
 | :-: | :-: |
 
