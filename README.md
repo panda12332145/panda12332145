@@ -334,7 +334,12 @@ Como estudante de cibersegurança, iniciei meu percurso no mundo da programaçã
 
 
 <p align="center">
-  <a href="https://status.kernel-crypt.com/status.svg"><img src="https://status.kernel-crypt.com/status.svg" width="100%" alt="Ilha animada com o status do servidor ao vivo" /></a>
+  <a href="https://status.kernel-crypt.com/status.svg">
+    <img src="https://status.kernel-crypt.com/status.svg"
+         width="1200"
+         height="450"
+         alt="Ilha animada com o status do servidor ao vivo" />
+  </a>
 </p>
 
 | ![panda12332145 Stats Profile](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=panda12332145&theme=dark) | ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=panda12332145&theme=dark) |
