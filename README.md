@@ -337,7 +337,6 @@ Como estudante de cibersegurança, iniciei meu percurso no mundo da programaçã
   <a href="https://status.kernel-crypt.com/status.svg">
     <img src="https://status.kernel-crypt.com/status.svg"
          width="1200"
-         height="650"
          alt="Ilha animada com o status do servidor ao vivo" />
   </a>
 </p>
