@@ -333,16 +333,7 @@ Como estudante de cibersegurança, iniciei meu percurso no mundo da programaçã
 </p>
 
 
-<p align="center">
-  <a href="https://status.kernel-crypt.com/status.svg">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://status.kernel-crypt.com/status.svg?versao=escura">
-      <img src="https://status.kernel-crypt.com/status.svg"
-           width="1200"
-           alt="Ilha animada com o status do servidor ao vivo" />
-    </picture>
-  </a>
-</p>
+ssdd
 
 | ![panda12332145 Stats Profile](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=panda12332145&theme=dark) | ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=panda12332145&theme=dark) |
 | :-: | :-: |
